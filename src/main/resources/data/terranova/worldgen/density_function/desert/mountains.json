@@ -1,0 +1,33 @@
+{
+  "type": "minecraft:add",
+  "left": 126,
+  "right": {
+    "type": "minecraft:add",
+    "left": {
+      "type": "minecraft:mul",
+      "left": 110,
+      "right": {
+        "type": "minecraft:min",
+        "left": 1,
+        "right": {
+          "type": "minecraft:max",
+          "left": 0,
+          "right": {
+            "type": "minecraft:mul",
+            "left": 1.010101,
+            "right": {
+              "type": "minecraft:sub",
+              "left": "terranova:desert/base",
+              "right": -0.44
+            }
+          }
+        }
+      }
+    },
+    "right": {
+      "type": "minecraft:mul",
+      "left": 47,
+      "right": "terranova:desert/outcrops"
+    }
+  }
+}

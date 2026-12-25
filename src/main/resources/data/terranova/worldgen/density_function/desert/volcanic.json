@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:add",
+  "left": 95,
+  "right": {
+    "type": "minecraft:add",
+    "left": {
+      "type": "minecraft:mul",
+      "left": 35,
+      "right": "terranova:desert/warp"
+    },
+    "right": {
+      "type": "minecraft:mul",
+      "left": 22,
+      "right": "terranova:desert/outcrops"
+    }
+  }
+}

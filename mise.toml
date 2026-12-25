@@ -1,0 +1,30 @@
+[tools]
+java = "25.0.5.1+2.0.LTS"
+
+[tasks.build]
+description = "Build the Minecraft mod"
+run = "./gradlew build"
+
+[tasks.clean]
+description = "Clean build artifacts"
+run = "./gradlew clean"
+
+[tasks.client]
+description = "Start Minecraft development client"
+run = "./gradlew runClient"
+
+[tasks.server]
+description = "Start Minecraft development server"
+run = "./gradlew runServer"
+
+[tasks.sources]
+description = "Generate Minecraft sources"
+run = "./gradlew genSources"
+
+[tasks.datagen]
+description = "Generate Minecraft resources"
+run = "./gradlew runDatagen"
+
+[tasks.test]
+description = "Run unit tests"
+run = "./gradlew test"

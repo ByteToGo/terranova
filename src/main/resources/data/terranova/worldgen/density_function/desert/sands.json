@@ -1,0 +1,43 @@
+{
+  "type": "minecraft:lerp",
+  "alpha": {
+    "type": "minecraft:mul",
+    "left": {
+      "type": "minecraft:mul",
+      "left": "terranova:desert/to_deep",
+      "right": "terranova:desert/to_deep"
+    },
+    "right": {
+      "type": "minecraft:sub",
+      "left": 3,
+      "right": {
+        "type": "minecraft:mul",
+        "left": 2,
+        "right": "terranova:desert/to_deep"
+      }
+    }
+  },
+  "first": {
+    "type": "minecraft:lerp",
+    "alpha": {
+      "type": "minecraft:mul",
+      "left": {
+        "type": "minecraft:mul",
+        "left": "terranova:desert/to_sea",
+        "right": "terranova:desert/to_sea"
+      },
+      "right": {
+        "type": "minecraft:sub",
+        "left": 3,
+        "right": {
+          "type": "minecraft:mul",
+          "left": 2,
+          "right": "terranova:desert/to_sea"
+        }
+      }
+    },
+    "first": "terranova:desert/great_dunes",
+    "second": "terranova:desert/sand_sea"
+  },
+  "second": "terranova:desert/deep_desert"
+}

@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:min",
+  "left": {
+    "type": "minecraft:mul",
+    "left": "terranova:desert/great_phase",
+    "right": 1.8518518518518516
+  },
+  "right": {
+    "type": "minecraft:mul",
+    "left": {
+      "type": "minecraft:sub",
+      "left": 1,
+      "right": "terranova:desert/great_phase"
+    },
+    "right": 2.1739130434782608
+  }
+}

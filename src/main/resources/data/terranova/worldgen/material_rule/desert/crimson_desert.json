@@ -1,0 +1,519 @@
+{
+  "type": "minecraft:sequence",
+  "sequence": [
+    {
+      "type": "minecraft:condition",
+      "if_true": "minecraft:on_floor",
+      "then_run": {
+        "type": "minecraft:sequence",
+        "sequence": [
+          {
+            "type": "minecraft:condition",
+            "if_true": {
+              "type": "minecraft:noise_threshold",
+              "noise": "terranova:desert/geology",
+              "min_threshold": -10,
+              "max_threshold": 0.206
+            },
+            "then_run": {
+              "type": "minecraft:sequence",
+              "sequence": [
+                {
+                  "type": "minecraft:condition",
+                  "if_true": {
+                    "type": "minecraft:noise_threshold",
+                    "noise": "terranova:desert/geology",
+                    "min_threshold": -10,
+                    "max_threshold": 0.1512
+                  },
+                  "then_run": {
+                    "type": "minecraft:block",
+                    "result_state": "minecraft:sand"
+                  }
+                },
+                {
+                  "type": "minecraft:condition",
+                  "if_true": {
+                    "type": "minecraft:noise_threshold",
+                    "noise": "terranova:desert/geology",
+                    "min_threshold": -10,
+                    "max_threshold": 0.1552
+                  },
+                  "then_run": {
+                    "type": "minecraft:condition",
+                    "if_true": {
+                      "type": "minecraft:noise_threshold",
+                      "noise": "terranova:desert/mosaic",
+                      "min_threshold": -10,
+                      "max_threshold": 0.64
+                    },
+                    "then_run": {
+                      "type": "minecraft:block",
+                      "result_state": "minecraft:sand"
+                    }
+                  }
+                },
+                {
+                  "type": "minecraft:condition",
+                  "if_true": {
+                    "type": "minecraft:noise_threshold",
+                    "noise": "terranova:desert/geology",
+                    "min_threshold": -10,
+                    "max_threshold": 0.15919999999999998
+                  },
+                  "then_run": {
+                    "type": "minecraft:condition",
+                    "if_true": {
+                      "type": "minecraft:noise_threshold",
+                      "noise": "terranova:desert/mosaic",
+                      "min_threshold": -10,
+                      "max_threshold": 0.48
+                    },
+                    "then_run": {
+                      "type": "minecraft:block",
+                      "result_state": "minecraft:sand"
+                    }
+                  }
+                },
+                {
+                  "type": "minecraft:condition",
+                  "if_true": {
+                    "type": "minecraft:noise_threshold",
+                    "noise": "terranova:desert/geology",
+                    "min_threshold": -10,
+                    "max_threshold": 0.16319999999999998
+                  },
+                  "then_run": {
+                    "type": "minecraft:condition",
+                    "if_true": {
+                      "type": "minecraft:noise_threshold",
+                      "noise": "terranova:desert/mosaic",
+                      "min_threshold": -10,
+                      "max_threshold": 0.32
+                    },
+                    "then_run": {
+                      "type": "minecraft:block",
+                      "result_state": "minecraft:sand"
+                    }
+                  }
+                },
+                {
+                  "type": "minecraft:condition",
+                  "if_true": {
+                    "type": "minecraft:noise_threshold",
+                    "noise": "terranova:desert/geology",
+                    "min_threshold": -10,
+                    "max_threshold": 0.1672
+                  },
+                  "then_run": {
+                    "type": "minecraft:condition",
+                    "if_true": {
+                      "type": "minecraft:noise_threshold",
+                      "noise": "terranova:desert/mosaic",
+                      "min_threshold": -10,
+                      "max_threshold": 0.16
+                    },
+                    "then_run": {
+                      "type": "minecraft:block",
+                      "result_state": "minecraft:sand"
+                    }
+                  }
+                },
+                {
+                  "type": "minecraft:condition",
+                  "if_true": {
+                    "type": "minecraft:noise_threshold",
+                    "noise": "terranova:desert/geology",
+                    "min_threshold": -10,
+                    "max_threshold": 0.1712
+                  },
+                  "then_run": {
+                    "type": "minecraft:condition",
+                    "if_true": {
+                      "type": "minecraft:noise_threshold",
+                      "noise": "terranova:desert/mosaic",
+                      "min_threshold": -10,
+                      "max_threshold": 0.0
+                    },
+                    "then_run": {
+                      "type": "minecraft:block",
+                      "result_state": "minecraft:sand"
+                    }
+                  }
+                },
+                {
+                  "type": "minecraft:condition",
+                  "if_true": {
+                    "type": "minecraft:noise_threshold",
+                    "noise": "terranova:desert/geology",
+                    "min_threshold": -10,
+                    "max_threshold": 0.1752
+                  },
+                  "then_run": {
+                    "type": "minecraft:condition",
+                    "if_true": {
+                      "type": "minecraft:noise_threshold",
+                      "noise": "terranova:desert/mosaic",
+                      "min_threshold": -10,
+                      "max_threshold": -0.16
+                    },
+                    "then_run": {
+                      "type": "minecraft:block",
+                      "result_state": "minecraft:sand"
+                    }
+                  }
+                },
+                {
+                  "type": "minecraft:condition",
+                  "if_true": {
+                    "type": "minecraft:noise_threshold",
+                    "noise": "terranova:desert/geology",
+                    "min_threshold": -10,
+                    "max_threshold": 0.1792
+                  },
+                  "then_run": {
+                    "type": "minecraft:condition",
+                    "if_true": {
+                      "type": "minecraft:noise_threshold",
+                      "noise": "terranova:desert/mosaic",
+                      "min_threshold": -10,
+                      "max_threshold": -0.32
+                    },
+                    "then_run": {
+                      "type": "minecraft:block",
+                      "result_state": "minecraft:sand"
+                    }
+                  }
+                },
+                {
+                  "type": "minecraft:condition",
+                  "if_true": {
+                    "type": "minecraft:noise_threshold",
+                    "noise": "terranova:desert/geology",
+                    "min_threshold": -10,
+                    "max_threshold": 0.1832
+                  },
+                  "then_run": {
+                    "type": "minecraft:condition",
+                    "if_true": {
+                      "type": "minecraft:noise_threshold",
+                      "noise": "terranova:desert/mosaic",
+                      "min_threshold": -10,
+                      "max_threshold": -0.48
+                    },
+                    "then_run": {
+                      "type": "minecraft:block",
+                      "result_state": "minecraft:sand"
+                    }
+                  }
+                },
+                {
+                  "type": "minecraft:condition",
+                  "if_true": {
+                    "type": "minecraft:noise_threshold",
+                    "noise": "terranova:desert/geology",
+                    "min_threshold": -10,
+                    "max_threshold": 0.18719999999999998
+                  },
+                  "then_run": {
+                    "type": "minecraft:condition",
+                    "if_true": {
+                      "type": "minecraft:noise_threshold",
+                      "noise": "terranova:desert/mosaic",
+                      "min_threshold": -10,
+                      "max_threshold": -0.64
+                    },
+                    "then_run": {
+                      "type": "minecraft:block",
+                      "result_state": "minecraft:sand"
+                    }
+                  }
+                },
+                {
+                  "type": "minecraft:condition",
+                  "if_true": {
+                    "type": "minecraft:noise_threshold",
+                    "noise": "terranova:desert/geology",
+                    "min_threshold": -10,
+                    "max_threshold": 0.19119999999999998
+                  },
+                  "then_run": {
+                    "type": "minecraft:condition",
+                    "if_true": {
+                      "type": "minecraft:noise_threshold",
+                      "noise": "terranova:desert/mosaic",
+                      "min_threshold": -10,
+                      "max_threshold": -0.8
+                    },
+                    "then_run": {
+                      "type": "minecraft:block",
+                      "result_state": "minecraft:sand"
+                    }
+                  }
+                },
+                {
+                  "type": "minecraft:block",
+                  "result_state": "minecraft:red_sand"
+                }
+              ]
+            }
+          },
+          {
+            "type": "minecraft:sequence",
+            "sequence": [
+              {
+                "type": "minecraft:condition",
+                "if_true": {
+                  "type": "minecraft:noise_threshold",
+                  "noise": "terranova:desert/geology",
+                  "min_threshold": -10,
+                  "max_threshold": 0.22210000000000002
+                },
+                "then_run": {
+                  "type": "minecraft:block",
+                  "result_state": "minecraft:red_sand"
+                }
+              },
+              {
+                "type": "minecraft:condition",
+                "if_true": {
+                  "type": "minecraft:noise_threshold",
+                  "noise": "terranova:desert/geology",
+                  "min_threshold": -10,
+                  "max_threshold": 0.22610000000000002
+                },
+                "then_run": {
+                  "type": "minecraft:condition",
+                  "if_true": {
+                    "type": "minecraft:noise_threshold",
+                    "noise": "terranova:desert/mosaic",
+                    "min_threshold": -10,
+                    "max_threshold": 0.64
+                  },
+                  "then_run": {
+                    "type": "minecraft:block",
+                    "result_state": "minecraft:red_sand"
+                  }
+                }
+              },
+              {
+                "type": "minecraft:condition",
+                "if_true": {
+                  "type": "minecraft:noise_threshold",
+                  "noise": "terranova:desert/geology",
+                  "min_threshold": -10,
+                  "max_threshold": 0.2301
+                },
+                "then_run": {
+                  "type": "minecraft:condition",
+                  "if_true": {
+                    "type": "minecraft:noise_threshold",
+                    "noise": "terranova:desert/mosaic",
+                    "min_threshold": -10,
+                    "max_threshold": 0.48
+                  },
+                  "then_run": {
+                    "type": "minecraft:block",
+                    "result_state": "minecraft:red_sand"
+                  }
+                }
+              },
+              {
+                "type": "minecraft:condition",
+                "if_true": {
+                  "type": "minecraft:noise_threshold",
+                  "noise": "terranova:desert/geology",
+                  "min_threshold": -10,
+                  "max_threshold": 0.2341
+                },
+                "then_run": {
+                  "type": "minecraft:condition",
+                  "if_true": {
+                    "type": "minecraft:noise_threshold",
+                    "noise": "terranova:desert/mosaic",
+                    "min_threshold": -10,
+                    "max_threshold": 0.32
+                  },
+                  "then_run": {
+                    "type": "minecraft:block",
+                    "result_state": "minecraft:red_sand"
+                  }
+                }
+              },
+              {
+                "type": "minecraft:condition",
+                "if_true": {
+                  "type": "minecraft:noise_threshold",
+                  "noise": "terranova:desert/geology",
+                  "min_threshold": -10,
+                  "max_threshold": 0.2381
+                },
+                "then_run": {
+                  "type": "minecraft:condition",
+                  "if_true": {
+                    "type": "minecraft:noise_threshold",
+                    "noise": "terranova:desert/mosaic",
+                    "min_threshold": -10,
+                    "max_threshold": 0.16
+                  },
+                  "then_run": {
+                    "type": "minecraft:block",
+                    "result_state": "minecraft:red_sand"
+                  }
+                }
+              },
+              {
+                "type": "minecraft:condition",
+                "if_true": {
+                  "type": "minecraft:noise_threshold",
+                  "noise": "terranova:desert/geology",
+                  "min_threshold": -10,
+                  "max_threshold": 0.2421
+                },
+                "then_run": {
+                  "type": "minecraft:condition",
+                  "if_true": {
+                    "type": "minecraft:noise_threshold",
+                    "noise": "terranova:desert/mosaic",
+                    "min_threshold": -10,
+                    "max_threshold": 0.0
+                  },
+                  "then_run": {
+                    "type": "minecraft:block",
+                    "result_state": "minecraft:red_sand"
+                  }
+                }
+              },
+              {
+                "type": "minecraft:condition",
+                "if_true": {
+                  "type": "minecraft:noise_threshold",
+                  "noise": "terranova:desert/geology",
+                  "min_threshold": -10,
+                  "max_threshold": 0.2461
+                },
+                "then_run": {
+                  "type": "minecraft:condition",
+                  "if_true": {
+                    "type": "minecraft:noise_threshold",
+                    "noise": "terranova:desert/mosaic",
+                    "min_threshold": -10,
+                    "max_threshold": -0.16
+                  },
+                  "then_run": {
+                    "type": "minecraft:block",
+                    "result_state": "minecraft:red_sand"
+                  }
+                }
+              },
+              {
+                "type": "minecraft:condition",
+                "if_true": {
+                  "type": "minecraft:noise_threshold",
+                  "noise": "terranova:desert/geology",
+                  "min_threshold": -10,
+                  "max_threshold": 0.2501
+                },
+                "then_run": {
+                  "type": "minecraft:condition",
+                  "if_true": {
+                    "type": "minecraft:noise_threshold",
+                    "noise": "terranova:desert/mosaic",
+                    "min_threshold": -10,
+                    "max_threshold": -0.32
+                  },
+                  "then_run": {
+                    "type": "minecraft:block",
+                    "result_state": "minecraft:red_sand"
+                  }
+                }
+              },
+              {
+                "type": "minecraft:condition",
+                "if_true": {
+                  "type": "minecraft:noise_threshold",
+                  "noise": "terranova:desert/geology",
+                  "min_threshold": -10,
+                  "max_threshold": 0.2541
+                },
+                "then_run": {
+                  "type": "minecraft:condition",
+                  "if_true": {
+                    "type": "minecraft:noise_threshold",
+                    "noise": "terranova:desert/mosaic",
+                    "min_threshold": -10,
+                    "max_threshold": -0.48
+                  },
+                  "then_run": {
+                    "type": "minecraft:block",
+                    "result_state": "minecraft:red_sand"
+                  }
+                }
+              },
+              {
+                "type": "minecraft:condition",
+                "if_true": {
+                  "type": "minecraft:noise_threshold",
+                  "noise": "terranova:desert/geology",
+                  "min_threshold": -10,
+                  "max_threshold": 0.2581
+                },
+                "then_run": {
+                  "type": "minecraft:condition",
+                  "if_true": {
+                    "type": "minecraft:noise_threshold",
+                    "noise": "terranova:desert/mosaic",
+                    "min_threshold": -10,
+                    "max_threshold": -0.64
+                  },
+                  "then_run": {
+                    "type": "minecraft:block",
+                    "result_state": "minecraft:red_sand"
+                  }
+                }
+              },
+              {
+                "type": "minecraft:condition",
+                "if_true": {
+                  "type": "minecraft:noise_threshold",
+                  "noise": "terranova:desert/geology",
+                  "min_threshold": -10,
+                  "max_threshold": 0.2621
+                },
+                "then_run": {
+                  "type": "minecraft:condition",
+                  "if_true": {
+                    "type": "minecraft:noise_threshold",
+                    "noise": "terranova:desert/mosaic",
+                    "min_threshold": -10,
+                    "max_threshold": -0.8
+                  },
+                  "then_run": {
+                    "type": "minecraft:block",
+                    "result_state": "minecraft:red_sand"
+                  }
+                }
+              },
+              {
+                "type": "minecraft:block",
+                "result_state": "minecraft:gravel"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "type": "minecraft:condition",
+      "if_true": "minecraft:under_floor",
+      "then_run": {
+        "type": "minecraft:block",
+        "result_state": "minecraft:red_sand"
+      }
+    },
+    {
+      "type": "minecraft:block",
+      "result_state": "minecraft:red_sandstone"
+    }
+  ]
+}

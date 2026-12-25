@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:min",
+  "left": 1,
+  "right": {
+    "type": "minecraft:max",
+    "left": 0,
+    "right": {
+      "type": "minecraft:mul",
+      "left": {
+        "type": "minecraft:sub",
+        "left": "terranova:desert/exposure",
+        "right": 0.2
+      },
+      "right": 2.5
+    }
+  }
+}

@@ -21,6 +21,8 @@ jobs:
           distribution: 'microsoft'
       - name: make gradle wrapper executable
         run: chmod +x ./gradlew
+      - name: Check desert resources
+        run: python3 tests/worldgen.py -v
       - name: build
         run: ./gradlew build
       - name: capture build artifacts

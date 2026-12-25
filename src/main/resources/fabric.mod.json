@@ -3,7 +3,7 @@
 	"id": "terranova",
 	"version": "${version}",
 	"name": "terranova",
-	"description": "This is an example description! Tell everyone what your mod is about!",
+	"description": "A dry survival world with fourteen desert biomes and no generated Overworld structures.",
 	"authors": [
 		"Me!"
 	],

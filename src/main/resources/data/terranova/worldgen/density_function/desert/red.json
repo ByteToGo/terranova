@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:add",
+  "left": 78,
+  "right": {
+    "type": "minecraft:add",
+    "left": {
+      "type": "minecraft:mul",
+      "left": 17,
+      "right": "terranova:desert/base"
+    },
+    "right": {
+      "type": "minecraft:mul",
+      "left": 19,
+      "right": "terranova:desert/small"
+    }
+  }
+}

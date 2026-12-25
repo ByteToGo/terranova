@@ -1,0 +1,28 @@
+{
+  "type": "minecraft:add",
+  "left": 56,
+  "right": {
+    "type": "minecraft:mul",
+    "left": 66,
+    "right": {
+      "type": "minecraft:min",
+      "left": 1,
+      "right": {
+        "type": "minecraft:max",
+        "left": 0,
+        "right": {
+          "type": "minecraft:mul",
+          "left": 8.0,
+          "right": {
+            "type": "minecraft:sub",
+            "left": {
+              "type": "minecraft:abs",
+              "input": "terranova:desert/warp"
+            },
+            "right": 0.065
+          }
+        }
+      }
+    }
+  }
+}

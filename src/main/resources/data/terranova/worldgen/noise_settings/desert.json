@@ -1,0 +1,47 @@
+{
+  "debug_functions": [
+    {
+      "function": "terranova:desert/geology",
+      "label": "Geology"
+    },
+    {
+      "function": "terranova:desert/exposure",
+      "label": "Exposure"
+    },
+    {
+      "function": "terranova:desert/height",
+      "label": "Dune height"
+    }
+  ],
+  "default_fluid": "minecraft:water",
+  "disable_mob_generation": false,
+  "legacy_random_source": false,
+  "material_rule": "terranova:overworld",
+  "noise": {
+    "height": 384,
+    "min_y": -64
+  },
+  "noise_router": {
+    "chunk_surface_level": "terranova:desert/surface_level",
+    "final_density": "terranova:desert/final_density",
+    "continents": "terranova:desert/geology",
+    "vegetation": "terranova:desert/exposure",
+    "depth": 0,
+    "ridges": 0,
+    "erosion": 0,
+    "temperature": 0
+  },
+  "sea_level": -64,
+  "spawn_target": [
+    {
+      "terranova:desert/geology": [
+        -0.28,
+        0.06
+      ],
+      "terranova:desert/exposure": [
+        -0.08,
+        0.21
+      ]
+    }
+  ]
+}

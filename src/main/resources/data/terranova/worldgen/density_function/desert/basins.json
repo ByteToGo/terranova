@@ -1,0 +1,43 @@
+{
+  "type": "minecraft:lerp",
+  "alpha": {
+    "type": "minecraft:min",
+    "left": 1,
+    "right": {
+      "type": "minecraft:max",
+      "left": 0,
+      "right": {
+        "type": "minecraft:mul",
+        "left": 2.6315789473684212,
+        "right": {
+          "type": "minecraft:sub",
+          "left": "terranova:desert/geology",
+          "right": -0.59
+        }
+      }
+    }
+  },
+  "first": {
+    "type": "minecraft:lerp",
+    "alpha": {
+      "type": "minecraft:min",
+      "left": 1,
+      "right": {
+        "type": "minecraft:max",
+        "left": 0,
+        "right": {
+          "type": "minecraft:mul",
+          "left": 11.111111,
+          "right": {
+            "type": "minecraft:sub",
+            "left": "terranova:desert/geology",
+            "right": -0.65
+          }
+        }
+      }
+    },
+    "first": "terranova:desert/salt_basin",
+    "second": "terranova:desert/ivory"
+  },
+  "second": "terranova:desert/sands"
+}

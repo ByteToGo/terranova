@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:sub",
+  "left": "terranova:desert/height",
+  "right": {
+    "type": "minecraft:gradient",
+    "axis": "y",
+    "tiling": "clamp_to_edge",
+    "from_coordinate": -64,
+    "to_coordinate": 320,
+    "from_value": -64,
+    "to_value": 320
+  }
+}

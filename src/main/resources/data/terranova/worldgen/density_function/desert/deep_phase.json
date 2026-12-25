@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:domain_warp",
+  "offset_x": {
+    "type": "minecraft:mul",
+    "left": 86,
+    "right": "terranova:desert/warp"
+  },
+  "input": {
+    "type": "minecraft:gradient",
+    "axis": "x",
+    "tiling": "repeat",
+    "from_coordinate": 0,
+    "to_coordinate": 520,
+    "from_value": 0,
+    "to_value": 1
+  }
+}

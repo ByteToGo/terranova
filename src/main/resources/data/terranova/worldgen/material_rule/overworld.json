@@ -1,0 +1,122 @@
+{
+  "type": "minecraft:sequence",
+  "sequence": [
+    "minecraft:bedrock_floor",
+    {
+      "type": "minecraft:condition",
+      "if_true": {
+        "type": "minecraft:biome",
+        "biome_is": "terranova:salt_flats"
+      },
+      "then_run": "terranova:desert/salt_flats"
+    },
+    {
+      "type": "minecraft:condition",
+      "if_true": {
+        "type": "minecraft:biome",
+        "biome_is": "terranova:oasis"
+      },
+      "then_run": "terranova:desert/oasis"
+    },
+    {
+      "type": "minecraft:condition",
+      "if_true": {
+        "type": "minecraft:biome",
+        "biome_is": "terranova:ivory_desert"
+      },
+      "then_run": "terranova:desert/ivory_desert"
+    },
+    {
+      "type": "minecraft:condition",
+      "if_true": {
+        "type": "minecraft:biome",
+        "biome_is": "terranova:great_dunes"
+      },
+      "then_run": "terranova:desert/great_dunes"
+    },
+    {
+      "type": "minecraft:condition",
+      "if_true": {
+        "type": "minecraft:biome",
+        "biome_is": "terranova:sand_sea"
+      },
+      "then_run": "terranova:desert/sand_sea"
+    },
+    {
+      "type": "minecraft:condition",
+      "if_true": {
+        "type": "minecraft:biome",
+        "biome_is": "terranova:deep_desert"
+      },
+      "then_run": "terranova:desert/deep_desert"
+    },
+    {
+      "type": "minecraft:condition",
+      "if_true": {
+        "type": "minecraft:biome",
+        "biome_is": "terranova:crimson_desert"
+      },
+      "then_run": "terranova:desert/crimson_desert"
+    },
+    {
+      "type": "minecraft:condition",
+      "if_true": {
+        "type": "minecraft:biome",
+        "biome_is": "terranova:fossil_fields"
+      },
+      "then_run": "terranova:desert/fossil_fields"
+    },
+    {
+      "type": "minecraft:condition",
+      "if_true": {
+        "type": "minecraft:biome",
+        "biome_is": "terranova:rocky_desert"
+      },
+      "then_run": "terranova:desert/rocky_desert"
+    },
+    {
+      "type": "minecraft:condition",
+      "if_true": {
+        "type": "minecraft:biome",
+        "biome_is": "terranova:petrified_forest"
+      },
+      "then_run": "terranova:desert/petrified_forest"
+    },
+    {
+      "type": "minecraft:condition",
+      "if_true": {
+        "type": "minecraft:biome",
+        "biome_is": "terranova:canyonlands"
+      },
+      "then_run": "terranova:desert/canyonlands"
+    },
+    {
+      "type": "minecraft:condition",
+      "if_true": {
+        "type": "minecraft:biome",
+        "biome_is": "terranova:mesa_highlands"
+      },
+      "then_run": "terranova:desert/mesa_highlands"
+    },
+    {
+      "type": "minecraft:condition",
+      "if_true": {
+        "type": "minecraft:biome",
+        "biome_is": "terranova:shield_mountains"
+      },
+      "then_run": "terranova:desert/shield_mountains"
+    },
+    {
+      "type": "minecraft:condition",
+      "if_true": {
+        "type": "minecraft:biome",
+        "biome_is": "terranova:obsidian_wastes"
+      },
+      "then_run": "terranova:desert/obsidian_wastes"
+    },
+    {
+      "type": "minecraft:block",
+      "result_state": "minecraft:sandstone"
+    }
+  ]
+}

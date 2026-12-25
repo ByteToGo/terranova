@@ -1,0 +1,80 @@
+{
+  "type": "minecraft:cache",
+  "input": {
+    "type": "minecraft:slice",
+    "axis": "y",
+    "coordinate": 0,
+    "input": {
+      "type": "minecraft:min",
+      "left": 302,
+      "right": {
+        "type": "minecraft:max",
+        "left": 35,
+        "right": {
+          "type": "minecraft:lerp",
+          "alpha": {
+            "type": "minecraft:min",
+            "left": 1,
+            "right": {
+              "type": "minecraft:max",
+              "left": 0,
+              "right": {
+                "type": "minecraft:mul",
+                "left": 13.157895,
+                "right": {
+                  "type": "minecraft:sub",
+                  "left": "terranova:desert/geology",
+                  "right": 0.21
+                }
+              }
+            }
+          },
+          "first": {
+            "type": "minecraft:lerp",
+            "alpha": {
+              "type": "minecraft:min",
+              "left": 1,
+              "right": {
+                "type": "minecraft:max",
+                "left": 0,
+                "right": {
+                  "type": "minecraft:mul",
+                  "left": 2.9411764705882355,
+                  "right": {
+                    "type": "minecraft:sub",
+                    "left": "terranova:desert/geology",
+                    "right": -0.12
+                  }
+                }
+              }
+            },
+            "first": "terranova:desert/basins",
+            "second": "terranova:desert/red"
+          },
+          "second": {
+            "type": "minecraft:lerp",
+            "alpha": {
+              "type": "minecraft:min",
+              "left": 1,
+              "right": {
+                "type": "minecraft:max",
+                "left": 0,
+                "right": {
+                  "type": "minecraft:mul",
+                  "left": 8.928571,
+                  "right": {
+                    "type": "minecraft:sub",
+                    "left": "terranova:desert/geology",
+                    "right": 0.318
+                  }
+                }
+              }
+            },
+            "first": "terranova:desert/rocks",
+            "second": "terranova:desert/highlands"
+          }
+        }
+      }
+    }
+  }
+}

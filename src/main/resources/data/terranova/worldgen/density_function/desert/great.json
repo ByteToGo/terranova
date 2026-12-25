@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:mul",
+  "left": {
+    "type": "minecraft:mul",
+    "left": "terranova:desert/great_ridge",
+    "right": "terranova:desert/great_ridge"
+  },
+  "right": {
+    "type": "minecraft:sub",
+    "left": 3,
+    "right": {
+      "type": "minecraft:mul",
+      "left": 2,
+      "right": "terranova:desert/great_ridge"
+    }
+  }
+}

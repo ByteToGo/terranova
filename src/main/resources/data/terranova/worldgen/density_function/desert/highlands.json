@@ -1,0 +1,64 @@
+{
+  "type": "minecraft:lerp",
+  "alpha": {
+    "type": "minecraft:min",
+    "left": 1,
+    "right": {
+      "type": "minecraft:max",
+      "left": 0,
+      "right": {
+        "type": "minecraft:mul",
+        "left": 8.333333,
+        "right": {
+          "type": "minecraft:sub",
+          "left": "terranova:desert/exposure",
+          "right": 0.08
+        }
+      }
+    }
+  },
+  "first": {
+    "type": "minecraft:lerp",
+    "alpha": {
+      "type": "minecraft:min",
+      "left": 1,
+      "right": {
+        "type": "minecraft:max",
+        "left": 0,
+        "right": {
+          "type": "minecraft:mul",
+          "left": 14.285714,
+          "right": {
+            "type": "minecraft:sub",
+            "left": "terranova:desert/exposure",
+            "right": -0.22
+          }
+        }
+      }
+    },
+    "first": "terranova:desert/ravines",
+    "second": "terranova:desert/mesas"
+  },
+  "second": {
+    "type": "minecraft:lerp",
+    "alpha": {
+      "type": "minecraft:min",
+      "left": 1,
+      "right": {
+        "type": "minecraft:max",
+        "left": 0,
+        "right": {
+          "type": "minecraft:mul",
+          "left": 8.333333,
+          "right": {
+            "type": "minecraft:sub",
+            "left": "terranova:desert/exposure",
+            "right": 0.3
+          }
+        }
+      }
+    },
+    "first": "terranova:desert/mountains",
+    "second": "terranova:desert/volcanic"
+  }
+}

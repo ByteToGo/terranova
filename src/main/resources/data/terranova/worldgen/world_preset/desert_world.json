@@ -1,0 +1,289 @@
+{
+  "dimensions": {
+    "minecraft:overworld": {
+      "type": "minecraft:overworld",
+      "generator": {
+        "type": "minecraft:noise",
+        "biome_source": {
+          "type": "minecraft:multi_noise",
+          "biomes": [
+            {
+              "biome": "terranova:salt_flats",
+              "parameters": {
+                "continentalness": [
+                  -2,
+                  -0.6477
+                ],
+                "humidity": [
+                  -2,
+                  0.5896
+                ],
+                "temperature": 0,
+                "erosion": 0,
+                "depth": 0,
+                "weirdness": 0,
+                "offset": 0
+              }
+            },
+            {
+              "biome": "terranova:oasis",
+              "parameters": {
+                "continentalness": [
+                  -2,
+                  -0.6477
+                ],
+                "humidity": [
+                  0.59,
+                  2
+                ],
+                "temperature": 0,
+                "erosion": 0,
+                "depth": 0,
+                "weirdness": 0,
+                "offset": 0
+              }
+            },
+            {
+              "biome": "terranova:ivory_desert",
+              "parameters": {
+                "continentalness": [
+                  -0.6473,
+                  -0.5021
+                ],
+                "humidity": [
+                  -2,
+                  2
+                ],
+                "temperature": 0,
+                "erosion": 0,
+                "depth": 0,
+                "weirdness": 0,
+                "offset": 0
+              }
+            },
+            {
+              "biome": "terranova:great_dunes",
+              "parameters": {
+                "continentalness": [
+                  -0.5017,
+                  0.171
+                ],
+                "humidity": [
+                  -2,
+                  -0.1886
+                ],
+                "temperature": 0,
+                "erosion": 0,
+                "depth": 0,
+                "weirdness": 0,
+                "offset": 0
+              }
+            },
+            {
+              "biome": "terranova:sand_sea",
+              "parameters": {
+                "continentalness": [
+                  -0.5017,
+                  0.171
+                ],
+                "humidity": [
+                  -0.1882,
+                  0.3332
+                ],
+                "temperature": 0,
+                "erosion": 0,
+                "depth": 0,
+                "weirdness": 0,
+                "offset": 0
+              }
+            },
+            {
+              "biome": "terranova:deep_desert",
+              "parameters": {
+                "continentalness": [
+                  -0.5017,
+                  0.171
+                ],
+                "humidity": [
+                  0.3336,
+                  2
+                ],
+                "temperature": 0,
+                "erosion": 0,
+                "depth": 0,
+                "weirdness": 0,
+                "offset": 0
+              }
+            },
+            {
+              "biome": "terranova:crimson_desert",
+              "parameters": {
+                "continentalness": [
+                  0.1714,
+                  0.2419
+                ],
+                "humidity": [
+                  -2,
+                  2
+                ],
+                "temperature": 0,
+                "erosion": 0,
+                "depth": 0,
+                "weirdness": 0,
+                "offset": 0
+              }
+            },
+            {
+              "biome": "terranova:fossil_fields",
+              "parameters": {
+                "continentalness": [
+                  0.2423,
+                  0.3601
+                ],
+                "humidity": [
+                  -2,
+                  -0.4153
+                ],
+                "temperature": 0,
+                "erosion": 0,
+                "depth": 0,
+                "weirdness": 0,
+                "offset": 0
+              }
+            },
+            {
+              "biome": "terranova:rocky_desert",
+              "parameters": {
+                "continentalness": [
+                  0.2423,
+                  0.3601
+                ],
+                "humidity": [
+                  -0.4149,
+                  0.5739
+                ],
+                "temperature": 0,
+                "erosion": 0,
+                "depth": 0,
+                "weirdness": 0,
+                "offset": 0
+              }
+            },
+            {
+              "biome": "terranova:petrified_forest",
+              "parameters": {
+                "continentalness": [
+                  0.2423,
+                  0.3601
+                ],
+                "humidity": [
+                  0.5743,
+                  2
+                ],
+                "temperature": 0,
+                "erosion": 0,
+                "depth": 0,
+                "weirdness": 0,
+                "offset": 0
+              }
+            },
+            {
+              "biome": "terranova:canyonlands",
+              "parameters": {
+                "continentalness": [
+                  0.3605,
+                  2
+                ],
+                "humidity": [
+                  -2,
+                  -0.1886
+                ],
+                "temperature": 0,
+                "erosion": 0,
+                "depth": 0,
+                "weirdness": 0,
+                "offset": 0
+              }
+            },
+            {
+              "biome": "terranova:mesa_highlands",
+              "parameters": {
+                "continentalness": [
+                  0.3605,
+                  2
+                ],
+                "humidity": [
+                  -0.1882,
+                  0.122
+                ],
+                "temperature": 0,
+                "erosion": 0,
+                "depth": 0,
+                "weirdness": 0,
+                "offset": 0
+              }
+            },
+            {
+              "biome": "terranova:shield_mountains",
+              "parameters": {
+                "continentalness": [
+                  0.3605,
+                  2
+                ],
+                "humidity": [
+                  0.1224,
+                  0.3559
+                ],
+                "temperature": 0,
+                "erosion": 0,
+                "depth": 0,
+                "weirdness": 0,
+                "offset": 0
+              }
+            },
+            {
+              "biome": "terranova:obsidian_wastes",
+              "parameters": {
+                "continentalness": [
+                  0.3605,
+                  2
+                ],
+                "humidity": [
+                  0.3563,
+                  2
+                ],
+                "temperature": 0,
+                "erosion": 0,
+                "depth": 0,
+                "weirdness": 0,
+                "offset": 0
+              }
+            }
+          ]
+        },
+        "settings": "terranova:desert"
+      }
+    },
+    "minecraft:the_end": {
+      "type": "minecraft:the_end",
+      "generator": {
+        "type": "minecraft:noise",
+        "biome_source": {
+          "type": "minecraft:the_end"
+        },
+        "settings": "minecraft:end"
+      }
+    },
+    "minecraft:the_nether": {
+      "type": "minecraft:the_nether",
+      "generator": {
+        "type": "minecraft:noise",
+        "biome_source": {
+          "type": "minecraft:multi_noise",
+          "preset": "minecraft:nether"
+        },
+        "settings": "minecraft:nether"
+      }
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:add",
+  "left": {
+    "type": "minecraft:add",
+    "left": 74,
+    "right": {
+      "type": "minecraft:mul",
+      "left": 6,
+      "right": "terranova:desert/base"
+    }
+  },
+  "right": {
+    "type": "minecraft:add",
+    "left": {
+      "type": "minecraft:mul",
+      "left": 5,
+      "right": "terranova:desert/small"
+    },
+    "right": {
+      "type": "minecraft:mul",
+      "left": 0.8,
+      "right": "terranova:desert/ripples"
+    }
+  }
+}
