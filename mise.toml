@@ -28,3 +28,30 @@ run = "./gradlew runDatagen"
 [tasks.test]
 description = "Run unit tests"
 run = "./gradlew test"
+
+[tasks.deploy]
+description = "Build and deploy TerraNova to Modrinth"
+run = '''
+set -eu
+
+: "${MODRINTH_MODS_DIR:?Missing Modrinth mods directory}"
+
+if [ ! -d "$MODRINTH_MODS_DIR" ]; then
+    echo "Modrinth mods directory does not exist."
+    exit 1
+fi
+
+./gradlew build
+
+VERSION=$(sed -n 's/^version=//p' gradle.properties)
+JAR="build/libs/terranova-${VERSION}.jar"
+
+if [ ! -f "$JAR" ]; then
+    echo "JAR not found: $JAR"
+    exit 1
+fi
+
+cp "$JAR" "$MODRINTH_MODS_DIR/terranova.jar"
+
+echo "TerraNova ${VERSION} successfully deployed."
+'''

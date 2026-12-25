@@ -17,7 +17,7 @@
             },
             "then_run": {
               "type": "minecraft:block",
-              "result_state": "minecraft:red_sand"
+              "result_state": "minecraft:sand"
             }
           },
           {
@@ -38,7 +38,7 @@
               },
               "then_run": {
                 "type": "minecraft:block",
-                "result_state": "minecraft:red_sand"
+                "result_state": "minecraft:sand"
               }
             }
           },
@@ -60,7 +60,7 @@
               },
               "then_run": {
                 "type": "minecraft:block",
-                "result_state": "minecraft:red_sand"
+                "result_state": "minecraft:sand"
               }
             }
           },
@@ -82,7 +82,7 @@
               },
               "then_run": {
                 "type": "minecraft:block",
-                "result_state": "minecraft:red_sand"
+                "result_state": "minecraft:sand"
               }
             }
           },
@@ -104,7 +104,7 @@
               },
               "then_run": {
                 "type": "minecraft:block",
-                "result_state": "minecraft:red_sand"
+                "result_state": "minecraft:sand"
               }
             }
           },
@@ -126,7 +126,7 @@
               },
               "then_run": {
                 "type": "minecraft:block",
-                "result_state": "minecraft:red_sand"
+                "result_state": "minecraft:sand"
               }
             }
           },
@@ -148,7 +148,7 @@
               },
               "then_run": {
                 "type": "minecraft:block",
-                "result_state": "minecraft:red_sand"
+                "result_state": "minecraft:sand"
               }
             }
           },
@@ -170,7 +170,7 @@
               },
               "then_run": {
                 "type": "minecraft:block",
-                "result_state": "minecraft:red_sand"
+                "result_state": "minecraft:sand"
               }
             }
           },
@@ -192,7 +192,7 @@
               },
               "then_run": {
                 "type": "minecraft:block",
-                "result_state": "minecraft:red_sand"
+                "result_state": "minecraft:sand"
               }
             }
           },
@@ -214,7 +214,7 @@
               },
               "then_run": {
                 "type": "minecraft:block",
-                "result_state": "minecraft:red_sand"
+                "result_state": "minecraft:sand"
               }
             }
           },
@@ -236,7 +236,7 @@
               },
               "then_run": {
                 "type": "minecraft:block",
-                "result_state": "minecraft:red_sand"
+                "result_state": "minecraft:sand"
               }
             }
           },

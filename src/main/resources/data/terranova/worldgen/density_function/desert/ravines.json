@@ -1,28 +1,44 @@
 {
   "type": "minecraft:add",
-  "left": 56,
-  "right": {
-    "type": "minecraft:mul",
-    "left": 66,
+  "left": {
+    "type": "minecraft:add",
+    "left": 56,
     "right": {
-      "type": "minecraft:min",
-      "left": 1,
+      "type": "minecraft:mul",
+      "left": 66,
       "right": {
-        "type": "minecraft:max",
-        "left": 0,
+        "type": "minecraft:min",
+        "left": 1,
         "right": {
-          "type": "minecraft:mul",
-          "left": 8.0,
+          "type": "minecraft:max",
+          "left": 0,
           "right": {
-            "type": "minecraft:sub",
-            "left": {
-              "type": "minecraft:abs",
-              "input": "terranova:desert/warp"
-            },
-            "right": 0.065
+            "type": "minecraft:mul",
+            "left": 8.0,
+            "right": {
+              "type": "minecraft:sub",
+              "left": {
+                "type": "minecraft:abs",
+                "input": "terranova:desert/warp"
+              },
+              "right": 0.065
+            }
           }
         }
       }
+    }
+  },
+  "right": {
+    "type": "minecraft:add",
+    "left": {
+      "type": "minecraft:mul",
+      "left": 7,
+      "right": "terranova:desert/outcrops"
+    },
+    "right": {
+      "type": "minecraft:mul",
+      "left": 2,
+      "right": "terranova:desert/ripples"
     }
   }
 }

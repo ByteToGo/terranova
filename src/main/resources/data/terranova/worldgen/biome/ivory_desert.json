@@ -88,8 +88,8 @@
       "modifier": "overlay"
     },
     "minecraft:gameplay/snow_golem_melts": true,
-    "minecraft:visual/sky_color": "#FFE9CE",
-    "minecraft:visual/fog_color": "#FFF2DD"
+    "minecraft:visual/sky_color": "#E5AB6E",
+    "minecraft:visual/fog_color": "#E6AF74"
   },
   "carvers": [],
   "downfall": 0.0,
